@@ -1,0 +1,222 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><meta name="theme-color" content="#f8f4e9"><title>《不一样的棋》隐私政策 · 小火苗工作室</title><style>
+:root {
+  --ink: #282b25;
+  --quiet: #655f53;
+  --red: #952f22;
+  --rule: #d9cfb9;
+  --wash: #f5efe2;
+  --paper: #fffdf7;
+  --song: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
+  color: var(--ink);
+  background: #f1ecdf;
+  font: 100%/1.9 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: clamp(1.75rem, 6vw, 4.25rem) clamp(1.12rem, 6.8vw, 5.5rem) 2rem;
+  border-top: .25rem solid var(--red);
+  background: var(--paper);
+  box-shadow: 0 0 2.8rem #4a33120a;
+  overflow-wrap: anywhere;
+  line-break: strict;
+}
+h1, h2, h3 { margin: 0; font-family: var(--song); line-height: 1.48; text-wrap: balance; }
+h1 { margin: .45em 0 .23em; font-size: clamp(1.375rem, 6.8vw, 2.6rem); letter-spacing: .015em; }
+h2 { font-size: clamp(1.3rem, 3.3vw, 1.62rem); }
+h3 { margin-top: 1.45em; font-size: 1.16rem; }
+p { margin: .78em 0 0; }
+ul, ol { padding-left: 1.42em; margin: .75em 0 0; }
+li + li { margin-top: .4em; }
+li::marker { color: var(--red); }
+a { color: var(--red); text-decoration-thickness: 1px; text-underline-offset: .24em; }
+a:hover { color: #691b12; text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--red); outline-offset: .2rem; }
+header { padding-bottom: 1.55rem; border-bottom: 1px solid var(--rule); }
+.brand, .dates { display: flex; align-items: center; color: var(--quiet); font-size: .9rem; }
+.brand { gap: .8rem; letter-spacing: .065em; }
+.seal {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.55rem;
+  height: 2.55rem;
+  border-radius: .26rem;
+  background: var(--red);
+  box-shadow: inset 0 0 0 3px var(--red), inset 0 0 0 4px #f6dfc2;
+  color: var(--paper);
+  font: 700 1.56rem/1 var(--song);
+  letter-spacing: 0;
+}
+.dates { flex-wrap: wrap; gap: .1rem 1.6rem; margin-top: .6rem; font-variant-numeric: tabular-nums; }
+.summary {
+  margin: 2rem 0;
+  padding: clamp(1rem, 3vw, 1.6rem);
+  background: var(--wash);
+  border-left: 3px solid var(--red);
+}
+.summary h2, nav h2 { color: var(--red); font-size: 1.18rem; }
+nav ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2.8rem;
+  padding-left: 1.95rem;
+  list-style: decimal-leading-zero;
+}
+nav li + li { margin: 0; }
+nav li::marker { font-size: .84rem; font-variant-numeric: tabular-nums; }
+nav a { display: block; padding: .4rem 0 .4rem .18rem; color: var(--ink); text-decoration-color: #bfb49e; }
+section { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--rule); scroll-margin-top: .5rem; }
+.no { color: var(--red); margin-right: .42em; }
+section:target h2 { color: var(--red); }
+.grid { margin: 1.35rem 0; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 1rem; line-height: 1.74; }
+th, td { padding: .8rem; border: 1px solid var(--rule); vertical-align: top; text-align: left; }
+thead th { background: var(--wash); }
+thead th:first-child { width: 19%; }
+thead th:nth-child(3) { width: 32%; }
+tbody td:first-child { font-weight: 600; }
+footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); text-align: right; }
+footer a { display: inline-block; padding: .45rem 0; }
+@media screen and (max-width: 48rem) {
+  main { padding-inline: clamp(1.1rem, 5.2vw, 2.4rem); }
+  .brand { font-size: .86rem; gap: .6rem; }
+  .dates { gap: 0 1.15rem; }
+  .summary { margin: 1.5rem 0; }
+  nav ol { grid-template-columns: minmax(0, 1fr); }
+  nav a { padding-block: .48rem; }
+  section { margin-top: 1.6rem; padding-top: 1.6rem; }
+  table, tbody, tr, td, tbody th { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tbody tr { border: 1px solid var(--rule); }
+  tbody tr + tr { margin-top: 1rem; }
+  tbody td, tbody th { border: 0; padding: .7rem 1rem; }
+  tbody td:first-child, tbody th { background: var(--wash); }
+  tbody td + td { border-top: 1px solid var(--rule); }
+  td::before { content: attr(data-label); display: block; color: var(--red); font: 600 .91rem/1.8 var(--song); }
+}
+@media print {
+  @page { size: A4; margin: 18mm 16mm; }
+  :root { --ink: #111; --quiet: #333; --red: #511b12; --rule: #aaa; --paper: white; background: white; }
+  body, table { font-size: 11pt; line-height: 1.65; }
+  main { max-width: none; padding: 0; border: 0; box-shadow: none; }
+  h1 { font-size: 21pt; }
+  h2 { font-size: 15pt; }
+  h3 { font-size: 12pt; }
+  header, .summary, tr { break-inside: avoid; }
+  h1, h2, h3 { break-after: avoid; }
+  p, li { orphans: 2; widows: 2; }
+  .seal { background: none; border: 1px solid; color: var(--red); box-shadow: none; }
+  .summary, section { margin: 1rem 0; padding-block: .85rem; }
+  th, td { padding: .45rem; }
+  a { color: inherit; }
+  nav, footer { display: none; }
+}
+
+</style></head><body><main id="top"><header><div class="brand"><span class="seal" aria-hidden="true">棋</span><span>小火苗工作室 · TapTap 小游戏</span></div><h1>《不一样的棋》隐私政策</h1><p class="dates"><span>更新日期　2026年12月12日</span><span>生效日期　2026年12月12日</span></p></header>
+<aside class="summary"><h2>温馨提示</h2><p>欢迎您使用小火苗工作室提供的《不一样的棋》。开始对弈前，请先了解以下事项。</p><ul>
+<li>游戏通过 TapTap 确认登录状态，无需另设游戏账号。请勿向我们提供账号密码或短信验证码。</li>
+<li>闯关进度和声音设置保存在当前设备上。清除小游戏数据或更换设备后，原有进度可能无法恢复。</li>
+<li>游戏有横幅、插屏和激励视频广告。广告可能提前加载。您可以自行决定是否观看视频来获得一步棋的提示。</li>
+<li>您可以查询、更正或删除自己的个人信息，也可以撤回授权。具体操作见第七节，联系方式见第十节。</li>
+<li>未成年人请与监护人共同阅读本政策。不满十四周岁的儿童须先取得监护人同意，再使用本游戏。</li>
+</ul><p>下文列出了各项功能所需的信息，以及 TapTap 和广告服务提供方处理信息的情形。请特别留意与您所使用的功能有关的内容。</p></aside>
+<p>小火苗工作室（以下简称“我们”）运营 TapTap 小游戏《不一样的棋》。本政策适用于您使用本游戏及向我们寻求帮助的过程。</p><p>您使用 TapTap 账号、平台服务或广告服务时，相关服务提供方也会处理部分信息。您可在第五节查看服务清单和相应的隐私政策。</p>
+<nav aria-label="章节目录"><h2>本政策的主要内容</h2><ol>
+<li><a href="#s1">我们如何收集和使用您的个人信息</a></li>
+<li><a href="#s2">我们如何保存您的个人信息</a></li>
+<li><a href="#s3">我们如何使用 Cookie 和同类技术</a></li>
+<li><a href="#s4">我们如何共享、转让和公开披露个人信息</a></li>
+<li><a href="#s5">第三方服务如何处理个人信息</a></li>
+<li><a href="#s6">我们如何保护您的个人信息</a></li>
+<li><a href="#s7">您如何管理自己的个人信息</a></li>
+<li><a href="#s8">我们如何保护未成年人的个人信息</a></li>
+<li><a href="#s9">本政策如何更新</a></li>
+<li><a href="#s10">如何联系我们</a></li>
+</ol></nav><article>
+<section id="s1"><h2><span class="no">一、</span>我们如何收集和使用您的个人信息</h2>
+<h3>（一）使用场景及处理目的</h3>
+<h3>确认登录状态</h3>
+<p>启动时，游戏调用 TapTap 登录接口，检查是否取得临时登录凭证。返回前台时，游戏可能再次检查会话。我们不保存该凭证，不用它换取您的平台用户标识，也不另建游戏账号。平台的实名认证和防沉迷核验由 TapTap 处理。游戏不直接要求您填写姓名或身份证号码。</p>
+<h3>保存闯关进度与设置</h3>
+<p>为让您下次继续闯关，游戏会在当前设备上记录已解锁的关卡、各关最高星级、首次启动和序幕结束标记，以及声音开关。棋盘计算和同屏双人对弈均在本机完成。游戏没有接入云存档，不向工作室上传棋谱或本机存档。</p>
+<h3>适配设备并维持运行</h3>
+<p>游戏运行时通过平台接口读取设备型号、系统及客户端版本、语言、窗口尺寸、像素比、屏幕安全区域和网络状态，用于适配画面、避开系统按钮并判断网络连接情况。我们未另设用户行为分析服务。</p>
+<h3>展示广告和提供对局提示</h3>
+<p>启动或进入相关场景时，游戏可能提前向平台请求广告。部分页面底部可显示横幅，对局结算后可能出现插屏。游戏在本次运行期间记录广告展示时间，用于控制展示间隔。 当您选择“看视频 · 提示一步”时，游戏根据平台返回的观看完成状态决定是否给出提示。您可以不看视频，正常继续下棋。</p>
+<h3>处理咨询和隐私申请</h3>
+<p>如果您来信或致电，我们会使用您的邮箱或来电号码、问题描述和您主动提供的截图，核实情况并回复。请先遮盖与问题无关的个人信息，无需发送证件照片、密码或验证码。</p>
+<h3>（二）设备功能与权限</h3>
+<p>下表说明游戏使用的设备功能。是否出现授权提示取决于设备系统和 TapTap 版本。</p>
+<div role="region" class="grid" aria-label="设备功能与权限"><table><thead><tr><th scope="col">功能</th><th scope="col">用途</th><th scope="col">何时使用</th><th scope="col">如何管理</th></tr></thead><tbody><tr><td data-label="功能">网络连接</td><td data-label="用途">连接 TapTap，检查登录状态，加载广告。</td><td data-label="何时使用">启动、恢复游戏或使用联网功能时。</td><td data-label="如何管理">可在系统中管理网络访问。断网可能影响启动或广告加载。</td></tr><tr><td data-label="功能">本机存储</td><td data-label="用途">读写关卡进度、星级、序幕标记和声音设置。</td><td data-label="何时使用">启动、结算和更改设置时。</td><td data-label="如何管理">可清除小游戏本地数据。无需访问相册或个人文件。</td></tr><tr><td data-label="功能">桌面快捷方式</td><td data-label="用途">在支持的设备上检查是否已添加，并按您的选择创建入口。</td><td data-label="何时使用">在首页点击“TapTap”，选择“加入桌面”时。</td><td data-label="如何管理">可拒绝系统提示或移除图标，不影响对局。</td></tr></tbody></table></div>
+<p>小游戏本身不申请访问通讯录、相册、摄像头、麦克风或精确位置。平台和广告服务涉及的信息见第五节。</p>
+<h3>（三）处理依据和用途变更</h3>
+<p>我们在提供您所请求的服务所必需的范围内处理信息。依法需要同意或单独同意的，我们会在相应处理前征得您的同意。拒绝可选功能不会影响其他无关功能。</p>
+<p>为履行法定义务等依法可不经同意的情形，我们只在必要范围内处理信息。若处理目的、方式或信息种类发生变化，我们会依法告知并在需要时重新征得同意。</p>
+</section>
+<section id="s2"><h2><span class="no">二、</span>我们如何保存您的个人信息</h2>
+<p>本机记录会保留在当前设备上，直至您主动清除、系统或平台清理小游戏数据，或游戏写入新记录将其覆盖。工作室没有可供恢复的云端副本。</p>
+<p>我们仅在解决问题和处理争议所需的最短期限内保留客服往来信息。目的实现或保存期限届满后，我们会删除或匿名化处理。法律另有保存要求的，按法定期限保存，期间限制其他使用。</p>
+<p>我们目前不主动将境内运营中收集的玩家个人信息提供至境外。如确需向境外提供，我们将依法履行告知、取得单独同意等适用义务。第三方服务的保存规则请见第五节所列政策。</p>
+</section>
+<section id="s3"><h2><span class="no">三、</span>我们如何使用 Cookie 和同类技术</h2>
+<h3>游戏内的本地记录</h3>
+<p>游戏使用小游戏本地存储来记住进度和偏好。我们没有在游戏中设置用于跨网站追踪您的 Cookie，也不使用存档为您建立广告画像。</p>
+<h3>第三方页面</h3>
+<p>当您打开平台页面或广告落地页时，页面提供方可能使用 Cookie 或类似技术维护登录、保障安全或统计访问。您可在相关平台或浏览器中管理这些记录。清除后，部分页面可能需要重新登录。</p>
+</section>
+<section id="s4"><h2><span class="no">四、</span>我们如何共享、转让和公开披露个人信息</h2>
+<h3>委托处理</h3>
+<p>如需委托服务商处理个人信息，我们会约定处理目的、期限、信息种类和保护措施，并监督其在约定范围内处理。</p>
+<h3>共享</h3>
+<p>我们不出售您的个人信息。运行小游戏和展示广告时，相关服务提供方可能通过平台接口直接收集必要信息。具体情况见第五节。我们不会把您的客服联系方式或本机通关记录交给广告服务商用于营销。</p>
+<h3>转让</h3>
+<p>如因合并、分立、解散或破产等原因需要转移个人信息，我们会告知接收方的名称和联系方式，要求其继续履行保护义务。接收方变更原处理目的或方式的，应依法重新取得您的同意。</p>
+<h3>公开披露与对外提供</h3>
+<p>我们不会公开您的个人信息。确需公开披露或向其他个人信息处理者提供时，我们将依法告知有关情况并取得您的单独同意，法律另有规定的除外。</p>
+</section>
+<section id="s5"><h2><span class="no">五、</span>第三方服务如何处理个人信息</h2>
+<h3>平台及广告服务清单</h3>
+<div role="region" class="grid" aria-label="第三方服务清单"><table><thead><tr><th scope="col">服务名称</th><th scope="col">使用目的</th><th scope="col">可能处理的信息</th><th scope="col">提供方及政策</th></tr></thead><tbody><tr><td data-label="服务名称">TapTap 小游戏平台</td><td data-label="使用目的">运行小游戏、登录校验、界面适配和创建桌面入口。</td><td data-label="可能处理的信息">平台账号及登录状态、设备型号、系统和客户端版本、网络状态、IP 地址、运行日志及快捷方式状态。</td><td data-label="提供方及政策">易玩（上海）网络科技有限公司。详见<a href="https://www.taptap.cn/doc/privacy-policy/">《TapTap 隐私政策》</a>。</td></tr><tr><td data-label="服务名称">TapADN SDK</td><td data-label="使用目的">加载和展示广告、衡量效果、防范作弊及确认激励结果。</td><td data-label="可能处理的信息">设备及系统信息、设备标识符（如 OAID、IDFV）、IP 地址、网络类型、应用信息、广告展示、点击、转化及故障记录。</td><td data-label="提供方及政策">上海艾得蒽数字科技有限公司及其关联方。详见<a href="https://ssp.dirichlet.cn/docs/agreement/">《TapADN SDK 隐私政策》</a>。</td></tr></tbody></table></div>
+<p>游戏通过 TapTap 小游戏接口调用广告服务。实际处理的信息取决于操作系统、平台版本、广告配置、您的授权和使用情况。表中列出的设备标识符由相关服务按适用条件处理，工作室不会通过游戏自行读取这些标识符。</p>
+<p>在您允许的情况下，广告服务方可能根据设备和广告互动信息推荐广告。您可在 TapTap 的“设置”中进入“隐私”，查看“广告推荐管理”。关闭个性化推荐后仍可能看到广告。菜单名称可能随版本调整。</p>
+</section>
+<section id="s6"><h2><span class="no">六、</span>我们如何保护您的个人信息</h2>
+<p>我们尽量减少工作室接触的玩家信息，将对局和存档留在设备上，并对需要处理的客服信息限制访问范围。</p>
+<p>仅由处理相关问题所需的人员查阅来信和附件。请您妥善保管设备，共用设备时，其他使用者可能看到本机进度。</p>
+<p>如发现账号异常，请及时通过 TapTap 的账号安全功能处理。涉及本游戏的信息安全问题，可按第十节联系我们。</p>
+<p>如发生或可能发生个人信息泄露、篡改或丢失，我们会及时采取补救措施，依法向有关部门报告，并按规定告知受影响的用户风险、处置情况及防护建议。</p>
+</section>
+<section id="s7"><h2><span class="no">七、</span>您如何管理自己的个人信息</h2>
+<h3>查阅、复制和更正</h3>
+<p>进入“墨上行脚”可查看已解锁关卡和星级，点击左上角的“音”或“静”可切换声音。如需查阅、复制、更正或补充我们持有的客服信息，请按第十节联系我们。</p>
+<h3>删除个人信息</h3>
+<p>如 TapTap 或设备系统提供小游戏数据管理功能，您可用它清除本机记录。请先核对清理范围，避免误删其他应用数据。移除桌面图标不会清除存档。若要删除我们保存的客服信息，请直接联系我们。</p>
+<h3>撤回同意和管理授权</h3>
+<p>您可以在 TapTap 的“设置”中进入“隐私”，查看“授权管理”，或在设备的应用权限设置中调整授权。您也可联系我们撤回基于同意开展的处理。撤回不影响此前基于同意进行的处理。</p>
+<p>关闭相关权限后，对应功能可能无法使用。您可以不选择观看激励视频，直接继续对局。</p>
+<h3>账号注销</h3>
+<p>本游戏没有独立账号。若只想删除游戏记录，清除本机存档即可。若您确需注销 TapTap 账号，请在 TapTap 的“设置”中进入“账号与安全”，按“永久注销账号”的提示操作。该操作会影响其他 TapTap 服务，请谨慎选择。</p>
+<h3>申请处理和申诉</h3>
+<p>您还可以要求我们解释本政策，或依法限制、拒绝相关处理。请说明希望办理的事项。需要核实身份时，我们只要求提供与请求相称的必要信息。</p>
+<p>我们会在收到申请后十五日内答复。对合理请求原则上不收费。若依法无法满足，我们会说明理由。您对处理结果有异议，可要求复核，也可以依法向有关部门投诉或向人民法院提起诉讼。</p>
+</section>
+<section id="s8"><h2><span class="no">八、</span>我们如何保护未成年人的个人信息</h2>
+<p>未成年人请在监护人的指导下阅读本政策并使用游戏。请监护人协助管理平台授权，提醒孩子不要在来信或截图中透露姓名、学校、家庭住址等无关信息。</p>
+<p>不满十四周岁儿童的个人信息属于敏感个人信息。我们仅在取得监护人同意且确有必要，或法律另有规定的情况下处理，并采取严格保护措施。监护人可以代为查阅、更正或删除相关信息，也可撤回同意。</p>
+<p>如果您发现儿童未经监护人同意向我们提供了个人信息，请按第十节联系我们。经核实后，我们会及时删除依法无需保留的信息。</p>
+</section>
+<section id="s9"><h2><span class="no">九、</span>本政策如何更新</h2>
+<p>游戏功能、所用服务或相关规定变化时，我们会相应修订本政策，在本页公布新版本，并标明更新日期和生效日期。</p>
+<p>涉及处理目的、信息种类、共享对象或您行使权利的方式等重大变化时，我们会通过显著提示等方式告知。依法需要重新取得同意的，我们会在取得同意后再开展相关处理。</p>
+</section>
+<section id="s10"><h2><span class="no">十、</span>如何联系我们</h2>
+<p>如有隐私问题、投诉或个人信息权利申请，您可通过以下方式联系我们。来信时请注明游戏名称和需要协助的事项。</p>
+<p>运营者　小火苗工作室</p>
+<p>联系邮箱　<a href="mailto:157423346@qq.com">157423346@qq.com</a></p>
+<p>联系电话　<a href="tel:15823581657">15823581657</a></p>
+<p>我们会在收到您的请求后十五日内答复。</p>
+</section></article><footer><a href="#top">回到顶部 ↑</a></footer></main></body></html>
